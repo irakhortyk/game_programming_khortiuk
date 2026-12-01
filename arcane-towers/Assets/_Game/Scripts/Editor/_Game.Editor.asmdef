@@ -1,0 +1,21 @@
+{
+    "name": "_Game.Editor",
+    "rootNamespace": "ArcaneTowers",
+    "references": [
+        "_Game",
+        "Unity.2D.Sprite.Editor",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

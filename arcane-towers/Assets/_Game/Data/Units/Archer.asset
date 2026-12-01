@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d0eae2958971254289f645b5b76f3e8, type: 3}
+  m_Name: Archer
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Units.UnitData
+  displayName: "\u041B\u0443\u0447\u043D\u0438\u043A"
+  kind: 0
+  maxHp: 260
+  damage: 50
+  attackInterval: 1
+  attackRange: 5
+  sightRange: 5.5
+  moveSpeed: 1
+  bodyRadius: 0.3
+  targets: 7
+  isRanged: 1
+  projectileSpeed: 12
+  visualPrefabPlayer: {fileID: 1654334213217114783, guid: dc461fcbdde12c9419a37321bc57d954, type: 3}
+  visualPrefabEnemy: {fileID: 3548019497953964916, guid: 16c2efe563bfd544face3ec5634efd04, type: 3}
+  visualScale: 1.1
+  visualHeight: 0
+  tintPlayer: {r: 1, g: 1, b: 1, a: 1}
+  tintEnemy: {r: 1, g: 1, b: 1, a: 1}

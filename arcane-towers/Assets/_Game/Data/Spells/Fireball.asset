@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 586110c3e0c6d8348be1c9a56ad7db75, type: 3}
+  m_Name: Fireball
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Cards.SpellData
+  effect: 0
+  radius: 2.5
+  delay: 0.6
+  damage: 350
+  buildingDamageMultiplier: 0.25
+  heal: 0

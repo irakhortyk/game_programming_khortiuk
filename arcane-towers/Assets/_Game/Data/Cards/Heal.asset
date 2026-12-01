@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bac9e96f268a9ac4eacd163741e74557, type: 3}
+  m_Name: Heal
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Cards.CardData
+  cardId: heal
+  displayName: "\u041B\u0456\u043A\u0443\u0432\u0430\u043D\u043D\u044F"
+  cost: 3
+  icon: {fileID: 21300000, guid: e3beb7d12e3d81f4a93ad08ec72a5ada, type: 3}
+  iconDisabled: {fileID: 21300000, guid: 03074d2ada111954db08f04965c08e98, type: 3}
+  kind: 1
+  unit: {fileID: 0}
+  spawnCount: 0
+  spawnSpread: 0
+  spell: {fileID: 11400000, guid: 092622e275aa7c84993241d17e6df568, type: 2}

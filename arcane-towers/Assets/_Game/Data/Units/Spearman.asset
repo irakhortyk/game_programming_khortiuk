@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d0eae2958971254289f645b5b76f3e8, type: 3}
+  m_Name: Spearman
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Units.UnitData
+  displayName: "\u0413\u043E\u0431\u043B\u0456\u043D"
+  kind: 0
+  maxHp: 550
+  damage: 80
+  attackInterval: 1
+  attackRange: 1.6
+  sightRange: 5.5
+  moveSpeed: 1
+  bodyRadius: 0.35
+  targets: 7
+  isRanged: 0
+  projectileSpeed: 0
+  visualPrefabPlayer: {fileID: 3485715005888897517, guid: 70cfc0ca7bb549c47a9f60a7a86446f7, type: 3}
+  visualPrefabEnemy: {fileID: 345619822488297807, guid: d79c6d6be226a6744a1dc531c0fa0340, type: 3}
+  visualScale: 1.55
+  visualHeight: 0
+  tintPlayer: {r: 1, g: 1, b: 1, a: 1}
+  tintEnemy: {r: 1, g: 1, b: 1, a: 1}

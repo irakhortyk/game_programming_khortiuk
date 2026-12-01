@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d0eae2958971254289f645b5b76f3e8, type: 3}
+  m_Name: Drone
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Units.UnitData
+  displayName: "\u0414\u0440\u043E\u043D"
+  kind: 1
+  maxHp: 380
+  damage: 75
+  attackInterval: 1
+  attackRange: 2
+  sightRange: 5.5
+  moveSpeed: 1.5
+  bodyRadius: 0.35
+  targets: 7
+  isRanged: 1
+  projectileSpeed: 9
+  visualPrefabPlayer: {fileID: 5268549527306973949, guid: 36929975dbb6ed34a9f78c260a5007b6, type: 3}
+  visualPrefabEnemy: {fileID: 2240628728243598192, guid: fe89731a5bf326b478d3beb21bae452a, type: 3}
+  visualScale: 0.95
+  visualHeight: 0.7
+  tintPlayer: {r: 1, g: 1, b: 1, a: 1}
+  tintEnemy: {r: 1, g: 1, b: 1, a: 1}

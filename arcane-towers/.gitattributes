@@ -1,0 +1,32 @@
+* text=auto eol=lf
+
+# Unity YAML
+*.unity text merge=unityyamlmerge eol=lf
+*.prefab text merge=unityyamlmerge eol=lf
+*.asset text merge=unityyamlmerge eol=lf
+*.meta text eol=lf
+*.controller text eol=lf
+*.anim text eol=lf
+*.mat text eol=lf
+*.physicsMaterial2D text eol=lf
+*.asmdef text eol=lf
+*.cs text diff=csharp eol=lf
+
+# Бінарні
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.psd binary
+*.tif binary
+*.tga binary
+*.aseprite binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.fbx binary
+*.zip binary
+*.dll binary
+*.exe binary

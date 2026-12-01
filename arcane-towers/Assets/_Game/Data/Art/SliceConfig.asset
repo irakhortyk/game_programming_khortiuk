@@ -1,0 +1,279 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2db9864ff7a4e240b64a643838e4884, type: 3}
+  m_Name: SliceConfig
+  m_EditorClassIdentifier: _Game.Editor::ArcaneTowers.Editor.SliceConfig
+  entries:
+  - path: Assets/ThirdParty/TinySwords_CC0/Factions/Knights/Troops/Warrior/Blue/Warrior_Blue.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Warrior_Blue
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: AttackSide1
+    - rowIndex: 3
+      animName: AttackSide2
+    - rowIndex: 4
+      animName: AttackDown1
+    - rowIndex: 5
+      animName: AttackDown2
+    - rowIndex: 6
+      animName: AttackUp1
+    - rowIndex: 7
+      animName: AttackUp2
+  - path: Assets/ThirdParty/TinySwords_CC0/Factions/Knights/Troops/Archer/Blue/Archer_Blue.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Archer_Blue
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: ShootUp
+    - rowIndex: 3
+      animName: ShootUpSide
+    - rowIndex: 4
+      animName: ShootSide
+    - rowIndex: 5
+      animName: ShootDownSide
+    - rowIndex: 6
+      animName: ShootDown
+  - path: Assets/_Game/Art/Units/Spearman/Spearman_Blue.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Spearman_Blue
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: AttackSide
+    - rowIndex: 3
+      animName: AttackDown
+    - rowIndex: 4
+      animName: AttackUp
+  - path: Assets/_Game/Art/Units/Golem/Golem_Blue.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Golem_Blue
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: AttackSide1
+    - rowIndex: 3
+      animName: AttackSide2
+    - rowIndex: 4
+      animName: AttackDown1
+    - rowIndex: 5
+      animName: AttackDown2
+    - rowIndex: 6
+      animName: AttackUp1
+    - rowIndex: 7
+      animName: AttackUp2
+  - path: Assets/ThirdParty/TinySwords_CC0/Factions/Knights/Troops/Warrior/Red/Warrior_Red.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Warrior_Red
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: AttackSide1
+    - rowIndex: 3
+      animName: AttackSide2
+    - rowIndex: 4
+      animName: AttackDown1
+    - rowIndex: 5
+      animName: AttackDown2
+    - rowIndex: 6
+      animName: AttackUp1
+    - rowIndex: 7
+      animName: AttackUp2
+  - path: Assets/ThirdParty/TinySwords_CC0/Factions/Knights/Troops/Archer/Red/Archer_Red.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Archer_Red
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: ShootUp
+    - rowIndex: 3
+      animName: ShootUpSide
+    - rowIndex: 4
+      animName: ShootSide
+    - rowIndex: 5
+      animName: ShootDownSide
+    - rowIndex: 6
+      animName: ShootDown
+  - path: Assets/_Game/Art/Units/Spearman/Spearman_Red.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Spearman_Red
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: AttackSide
+    - rowIndex: 3
+      animName: AttackDown
+    - rowIndex: 4
+      animName: AttackUp
+  - path: Assets/_Game/Art/Units/Golem/Golem_Red.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Golem_Red
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Run
+    - rowIndex: 2
+      animName: AttackSide1
+    - rowIndex: 3
+      animName: AttackSide2
+    - rowIndex: 4
+      animName: AttackDown1
+    - rowIndex: 5
+      animName: AttackDown2
+    - rowIndex: 6
+      animName: AttackUp1
+    - rowIndex: 7
+      animName: AttackUp2
+  - path: Assets/ThirdParty/TinySwords_CC0/Factions/Knights/Troops/Dead/Dead.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Dead
+    rows:
+    - rowIndex: 0
+      animName: Dead1
+    - rowIndex: 1
+      animName: Dead2
+  - path: Assets/ThirdParty/TinySwords_CC0/Effects/Explosion/Explosions.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Explosion
+    rows:
+    - rowIndex: 0
+      animName: Explosion
+  - path: Assets/ThirdParty/TinySwords_CC0/Effects/Fire/Fire.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Fire
+    rows:
+    - rowIndex: 0
+      animName: Fire
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Water/Foam/Foam.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Foam
+    rows:
+    - rowIndex: 0
+      animName: Foam
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Ground/Tilemap_Flat.png
+    cellW: 64
+    cellH: 64
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Flat
+    rows: []
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Bridge/Bridge_All.png
+    cellW: 64
+    cellH: 64
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Bridge
+    rows: []
+  - path: Assets/ThirdParty/TinySwords_CC0/Factions/Knights/Troops/Archer/Arrow/Arrow.png
+    cellW: 64
+    cellH: 64
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Arrow
+    rows: []
+  - path: Assets/ThirdParty/TinySwords_CC0/Resources/Trees/Tree.png
+    cellW: 192
+    cellH: 192
+    pivot: {x: 0.5, y: 0.2}
+    prefix: Tree
+    rows:
+    - rowIndex: 0
+      animName: Idle
+    - rowIndex: 1
+      animName: Hit
+    - rowIndex: 2
+      animName: Stump
+  - path: Assets/ThirdParty/TinySwords_CC0/Resources/Sheep/HappySheep_Idle.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.3}
+    prefix: Sheep
+    rows:
+    - rowIndex: 0
+      animName: Idle
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Water/Rocks/Rocks_01.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Rocks_01
+    rows:
+    - rowIndex: 0
+      animName: Idle
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Water/Rocks/Rocks_02.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Rocks_02
+    rows:
+    - rowIndex: 0
+      animName: Idle
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Water/Rocks/Rocks_03.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Rocks_03
+    rows:
+    - rowIndex: 0
+      animName: Idle
+  - path: Assets/ThirdParty/TinySwords_CC0/Terrain/Water/Rocks/Rocks_04.png
+    cellW: 128
+    cellH: 128
+    pivot: {x: 0.5, y: 0.5}
+    prefix: Rocks_04
+    rows:
+    - rowIndex: 0
+      animName: Idle

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e40fd7ebcb17e454e861cbaa65a775fd, type: 3}
+  m_Name: ArenaConfig
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Core.ArenaConfig
+  width: 18
+  height: 32
+  riverMinY: -1
+  riverMaxY: 1
+  bridgeLeftX: -5.5
+  bridgeRightX: 5.5
+  leftLaneX: -5.5
+  rightLaneX: 5.5
+  playerLeftTower: {x: -5.5, y: -9.5}
+  playerRightTower: {x: 5.5, y: -9.5}
+  playerFortress: {x: 0, y: -13}
+  playerLeftDeployZone:
+    serializedVersion: 2
+    x: -8
+    y: -15
+    width: 5
+    height: 13
+  playerRightDeployZone:
+    serializedVersion: 2
+    x: 3
+    y: -15
+    width: 5
+    height: 13
+  showDebug: 0

@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff1346844aaacf54090ab8995069fc18, type: 3}
+  m_Name: FeelSettings
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Vfx.FeelSettings
+  flashDuration: 0.1
+  flashColor: {r: 1, g: 0.45, b: 0.4, a: 1}
+  spawnPopDuration: 0.25
+  deathFadeDelay: 0.15
+  deathFadeDuration: 0.3
+  numberRise: 0.8
+  numberLifetime: 0.6
+  numberFontSize: 9
+  numberDamageColor: {r: 1, g: 0.87, b: 0.45, a: 1}
+  numberHealColor: {r: 0.41960785, g: 0.827451, b: 0.41960785, a: 1}
+  numberPoolSize: 24
+  shakeFireball: 0.12
+  shakeFireballTime: 0.2
+  shakeTower: 0.3
+  shakeTowerTime: 0.35
+  shakeFortress: 0.6
+  shakeFortressTime: 0.6
+  shakeFrequency: 25
+  ghostAlpha: 0.8
+  ghostOutlineColor: {r: 0.3529412, g: 0.7254902, b: 0.73333335, a: 1}
+  ghostOutlineWidth: 0.05
+  spellRingAlpha: 0.95
+  spellFillAlpha: 0.25
+  markerAlphaMin: 0.45
+  markerPulseSpeed: 8
+  invalidColor: {r: 0.9098039, g: 0.34117648, b: 0.2901961, a: 1}
+  zoneAlphaMin: 0.16
+  zoneAlphaMax: 0.32
+  zonePulseSpeed: 3
+  rejectDuration: 0.25
+  rejectAmplitude: 10
+  rejectFrequency: 40
+  bannerIn: 0.35
+  bannerHold: 0.8
+  bannerOut: 0.25
+  endDimTime: 0.25
+  endDimWin: 0.82
+  endDimLoss: 0.85
+  endPanelIn: 0.4
+  endCountUp: 0.7
+  endButtonsDelay: 0.6
+  confettiCount: 72
+  endStarDelay: 0.18
+  endStarIn: 0.3
+  menuUnselectedTint: 0.82
+  confettiLifetime: 2.4
+  confettiSpeed: 1100
+  confettiGravity: 1100
+  fadeTime: 0.3
+  breathAmplitude: 0.04
+  breathSpeed: 3
+  timerPulseAmplitude: 0.06
+  timerPulseSpeed: 6.2832

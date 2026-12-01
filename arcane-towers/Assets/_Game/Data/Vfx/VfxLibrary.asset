@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22e04e3c7432e4344b25e37c34625968, type: 3}
+  m_Name: VfxLibrary
+  m_EditorClassIdentifier: _Game::ArcaneTowers.Vfx.VfxLibrary
+  meleeHit: {fileID: 7741905609170537742, guid: ae1847dbcfc69974da23bdc0a70709fa, type: 3}
+  projectileHit: {fileID: 8404522870909502480, guid: b3392cda5b2f00a439cdcb91d8415083, type: 3}
+  arrowTrail: {fileID: 3620077146705562575, guid: 669d18c38583661498311d187fd9baef, type: 3}
+  fireballProjectile: {fileID: 7730941670842298852, guid: 7f054276299c8a443bcde3eb83ad5e5e, type: 3}
+  fireballExplosion: {fileID: 8606091181943336822, guid: ae2771d45647dbd469eaa80d7397e575, type: 3}
+  heal: {fileID: 5187444205201803554, guid: 6eceacc0eda016e499b3b357e4647933, type: 3}
+  towerDestroyed: {fileID: 6741764723965158916, guid: 404f64b5344e5f246ad774ee91b12f88, type: 3}
+  deploy: {fileID: 6092808899373049418, guid: 965257c0945b4f6448b4f386a032b0fa, type: 3}
+  unitDeath: {fileID: 7991572533483410542, guid: 6db709ab7c22f84429ef4f0ff9f830e2, type: 3}
+  maxActive: 40
+  fireballDropHeight: 6
